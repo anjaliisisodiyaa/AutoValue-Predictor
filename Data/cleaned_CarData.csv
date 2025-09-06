@@ -1,0 +1,719 @@
+name,company,year,Price,kms_driven,fuel_type
+Hyundai Santro Xing,hyundai,2007,80000.0,45000.0,Petrol
+Mahindra Jeep CL550,mahindra,2006,425000.0,40.0,Diesel
+Hyundai Grand i10,hyundai,2014,325000.0,28000.0,Petrol
+Ford EcoSport Titanium,ford,2014,575000.0,36000.0,Diesel
+Ford Figo,ford,2012,175000.0,41000.0,Diesel
+Hyundai Eon,hyundai,2013,190000.0,25000.0,Petrol
+Ford EcoSport Ambiente,ford,2016,830000.0,24530.0,Diesel
+Maruti Suzuki Alto,maruti,2015,250000.0,60000.0,Petrol
+Skoda Fabia Classic,skoda,2010,182000.0,60000.0,Petrol
+Maruti Suzuki Stingray,maruti,2015,315000.0,30000.0,Petrol
+Hyundai Elite i20,hyundai,2014,415000.0,32000.0,Petrol
+Mahindra Scorpio SLE,mahindra,2015,320000.0,48660.0,Diesel
+Audi A8,audi,2017,1000000.0,4000.0,Petrol
+Audi Q7,audi,2014,500000.0,16934.0,Diesel
+Mahindra Scorpio S10,mahindra,2016,350000.0,43000.0,Diesel
+Maruti Suzuki Alto,maruti,2014,160000.0,35550.0,Petrol
+Mahindra Scorpio S10,mahindra,2016,310000.0,39522.0,Diesel
+Maruti Suzuki Alto,maruti,2015,75000.0,39000.0,Petrol
+Hyundai i20 Sportz,hyundai,2012,100000.0,55000.0,Petrol
+Maruti Suzuki Alto,maruti,2017,190000.0,72000.0,Petrol
+Maruti Suzuki Vitara,maruti,2016,290000.0,15975.0,Diesel
+Maruti Suzuki Alto,maruti,2008,95000.0,70000.0,Petrol
+Mahindra Bolero DI,mahindra,2017,180000.0,23452.0,Diesel
+Maruti Suzuki Swift,maruti,2014,385000.0,35522.0,Diesel
+Mahindra Scorpio S10,mahindra,2015,250000.0,48508.0,Diesel
+Maruti Suzuki Swift,maruti,2017,180000.0,15487.0,Petrol
+Maruti Suzuki Wagon,maruti,2013,105000.0,39000.0,Petrol
+Maruti Suzuki Wagon,maruti,2013,105000.0,39000.0,Petrol
+Toyota Innova 2.0,toyota,2012,650000.0,82000.0,Diesel
+Renault Lodgy 85,renault,2018,689999.0,20000.0,Diesel
+Skoda Yeti Ambition,skoda,2012,448000.0,68000.0,Diesel
+Maruti Suzuki Baleno,maruti,2017,549000.0,32000.0,Diesel
+Renault Duster 110,renault,2012,501000.0,38000.0,Diesel
+Renault Duster 85,renault,2013,489999.0,27000.0,Diesel
+Honda City 1.5,honda,2011,280000.0,33000.0,Petrol
+Maruti Suzuki Dzire,maruti,2013,349999.0,46000.0,Diesel
+Honda Amaze,honda,2013,284999.0,46000.0,Diesel
+Honda Amaze 1.5,honda,2015,345000.0,36000.0,Diesel
+Honda City,honda,2015,499999.0,55000.0,Petrol
+Datsun Redi GO,datsun,2017,235000.0,16000.0,Petrol
+Maruti Suzuki SX4,maruti,2010,249999.0,36000.0,Petrol
+Mitsubishi Pajero Sport,mitsubishi,2015,1475000.0,47000.0,Diesel
+Mahindra Scorpio S10,mahindra,2015,395000.0,35000.0,Diesel
+Maruti Suzuki Swift,maruti,2017,220000.0,30874.0,Petrol
+Honda City ZX,honda,2017,170000.0,15000.0,Diesel
+Maruti Suzuki Wagon,maruti,2013,85000.0,29685.0,Petrol
+Tata Indigo eCS,tata,2017,200000.0,130000.0,Diesel
+Mahindra Scorpio SLE,mahindra,2012,570000.0,19000.0,Diesel
+Volkswagen Polo Highline,volkswagen,2014,315000.0,60000.0,Petrol
+Chevrolet Spark LS,chevrolet,2010,110000.0,41000.0,Petrol
+Renault Duster 110PS,renault,2012,501000.0,35000.0,Diesel
+Honda City,honda,2015,448999.0,54000.0,Petrol
+Skoda Fabia 1.2L,skoda,2011,159500.0,38200.0,Diesel
+Honda Amaze,honda,2015,344999.0,22000.0,Petrol
+Renault Duster,renault,2014,449999.0,50000.0,Diesel
+Mahindra Scorpio S4,mahindra,2015,865000.0,30000.0,Diesel
+Mahindra Scorpio VLX,mahindra,2014,699000.0,50000.0,Diesel
+Mahindra Quanto C8,mahindra,2013,375000.0,20000.0,Diesel
+Ford EcoSport,ford,2017,489999.0,39000.0,Petrol
+Honda Brio,honda,2012,224999.0,30000.0,Petrol
+Volkswagen Vento Highline,volkswagen,2019,1200000.0,3600.0,Diesel
+Hyundai i20 Magna,hyundai,2009,195000.0,32000.0,Petrol
+Toyota Corolla Altis,toyota,2010,351000.0,38000.0,Diesel
+Hyundai Verna Transform,hyundai,2008,160000.0,45000.0,Petrol
+Toyota Corolla Altis,toyota,2009,240000.0,35000.0,Petrol
+Honda City 1.5,honda,2005,90000.0,50000.0,Petrol
+Skoda Fabia 1.2L,skoda,2011,155000.0,45863.0,Diesel
+BMW 3 Series,bmw,2011,600000.0,60500.0,Petrol
+Maruti Suzuki A,maruti,2011,189500.0,12500.0,Petrol
+Toyota Etios GD,toyota,2013,350000.0,60000.0,Diesel
+Ford Figo Diesel,ford,2012,210000.0,35000.0,Diesel
+Maruti Suzuki Swift,maruti,2014,390000.0,35000.0,Petrol
+Chevrolet Beat LT,chevrolet,2012,135000.0,45000.0,Diesel
+BMW 7 Series,bmw,2009,1600000.0,35000.0,Petrol
+Mahindra XUV500 W8,mahindra,2013,701000.0,38000.0,Diesel
+Hyundai i10 Magna,hyundai,2014,265000.0,18000.0,Petrol
+Hyundai Verna Fluidic,hyundai,2015,525000.0,35000.0,Diesel
+Maruti Suzuki Swift,maruti,2013,372000.0,13349.0,Petrol
+Maruti Suzuki Ertiga,maruti,2016,635000.0,29000.0,Petrol
+Ford EcoSport Titanium,ford,2014,550000.0,44000.0,Diesel
+Maruti Suzuki Ertiga,maruti,2016,575000.0,29000.0,Petrol
+Maruti Suzuki Ertiga,maruti,2013,485000.0,42000.0,Diesel
+Maruti Suzuki Alto,maruti,2012,155000.0,14000.0,Petrol
+Hyundai Grand i10,hyundai,2014,345000.0,49000.0,Diesel
+Honda Amaze 1.2,honda,2014,325000.0,42000.0,Petrol
+Hyundai i20 Asta,hyundai,2012,329500.0,36200.0,Diesel
+Ford Figo Diesel,ford,2014,195000.0,50000.0,Diesel
+Maruti Suzuki Eeco,maruti,2015,251111.0,55000.0,Petrol
+Maruti Suzuki Ertiga,maruti,2014,569999.0,45000.0,Petrol
+Maruti Suzuki Esteem,maruti,2007,69999.0,51000.0,Petrol
+Maruti Suzuki Ritz,maruti,2014,299999.0,19000.0,Petrol
+Maruti Suzuki Dzire,maruti,2009,220000.0,46000.0,Petrol
+Maruti Suzuki Ritz,maruti,2013,399999.0,33000.0,Diesel
+Maruti Suzuki Dzire,maruti,2015,450000.0,104000.0,Diesel
+Toyota Etios Liva,toyota,2014,270000.0,55000.0,Petrol
+Hyundai i20 Sportz,hyundai,2011,350000.0,33333.0,Diesel
+Chevrolet Spark,chevrolet,2012,158400.0,33600.0,Petrol
+Maruti Suzuki Alto,maruti,2017,350000.0,5600.0,Petrol
+Nissan Micra XV,nissan,2011,179000.0,41000.0,Petrol
+Maruti Suzuki Swift,maruti,2007,125000.0,70000.0,Petrol
+Maruti Suzuki Alto,maruti,2018,200000.0,7500.0,Petrol
+Honda Amaze 1.5,honda,2013,299000.0,45000.0,Diesel
+Maruti Suzuki Alto,maruti,2015,220000.0,38000.0,Petrol
+Chevrolet Beat,chevrolet,2015,150000.0,30000.0,Petrol
+Honda City 1.5,honda,2010,285000.0,35000.0,Petrol
+Ford EcoSport Trend,ford,2016,830000.0,24330.0,Diesel
+Hyundai i20 Asta,hyundai,2009,210000.0,65480.0,Petrol
+Maruti Suzuki Swift,maruti,2013,340000.0,41000.0,Petrol
+Tata Indica V2,tata,2006,90000.0,20000.0,Petrol
+Toyota Corolla Altis,toyota,2010,289999.0,70000.0,Petrol
+Toyota Corolla Altis,toyota,2012,349999.0,59000.0,Petrol
+Toyota Innova 2.5,toyota,2012,849999.0,99000.0,Diesel
+Volkswagen Jetta Highline,volkswagen,2014,749999.0,46000.0,Diesel
+Volkswagen Polo Comfortline,volkswagen,2015,399999.0,2800.0,Petrol
+Volkswagen Polo,volkswagen,2014,274999.0,32000.0,Petrol
+Mahindra Scorpio,mahindra,2015,984999.0,22000.0,Diesel
+Nissan Sunny,nissan,2012,224999.0,45000.0,Petrol
+Hyundai Elite i20,hyundai,2018,599999.0,21000.0,Petrol
+Renault Kwid,renault,2016,244999.0,11000.0,Petrol
+Renault Duster,renault,2013,399999.0,41000.0,Diesel
+Renault Duster,renault,2014,474999.0,50000.0,Diesel
+Mahindra Scorpio VLX,mahindra,2011,499999.0,66000.0,Diesel
+Maruti Suzuki Alto,maruti,2018,310000.0,3000.0,Petrol
+Chevrolet Spark LT,chevrolet,2010,85000.0,45000.0,Petrol
+Datsun Redi GO,datsun,2016,245000.0,7000.0,Petrol
+Maruti Suzuki Swift,maruti,2010,189500.0,38500.0,Diesel
+Fiat Punto Emotion,fiat,2012,169500.0,37200.0,Diesel
+Maruti Suzuki Swift,maruti,2010,159500.0,43200.0,Diesel
+Toyota Etios GD,toyota,2013,275000.0,24800.0,Petrol
+Hyundai i20 Sportz,hyundai,2014,370000.0,60000.0,Diesel
+Hyundai i10 Sportz,hyundai,2010,168000.0,45872.0,Petrol
+Chevrolet Beat LT,chevrolet,2011,150000.0,40000.0,Diesel
+Chevrolet Beat LS,chevrolet,2011,145000.0,45000.0,Diesel
+Chevrolet Beat LT,chevrolet,2012,98500.0,38000.0,Diesel
+Tata Indigo CS,tata,2011,85000.0,11400.0,Diesel
+Toyota Corolla Altis,toyota,2015,575000.0,42000.0,Petrol
+Honda City 1.5,honda,2014,549000.0,39000.0,Petrol
+Maruti Suzuki Swift,maruti,2011,209000.0,47000.0,Diesel
+Hyundai Eon Era,hyundai,2013,185000.0,27000.0,Petrol
+Mahindra Scorpio S10,mahindra,2015,900000.0,97200.0,Diesel
+Mahindra XUV500,mahindra,2014,699999.0,52000.0,Diesel
+Ford Fiesta,ford,2011,274999.0,55000.0,Diesel
+Honda City,honda,2015,599999.0,30000.0,Diesel
+Maruti Suzuki Wagon,maruti,2012,199999.0,44000.0,Petrol
+Honda City,honda,2014,544999.0,45000.0,Diesel
+Hyundai i20,hyundai,2009,199000.0,31000.0,Petrol
+Tata Indigo eCS,tata,2016,320000.0,175430.0,Diesel
+Hyundai Fluidic Verna,hyundai,2015,540000.0,38000.0,Diesel
+Mahindra Quanto C8,mahindra,2013,340000.0,37000.0,Diesel
+Fiat Petra ELX,fiat,2008,75000.0,65000.0,Petrol
+Hyundai Santro Xing,hyundai,2005,49000.0,7500.0,Petrol
+Maruti Suzuki Ciaz,maruti,2016,700000.0,3350.0,Petrol
+Maruti Suzuki Zen,maruti,2000,55000.0,60000.0,Petrol
+Hyundai Creta 1.6,hyundai,2017,895000.0,32000.0,Petrol
+Mahindra Scorpio SLX,mahindra,2007,355000.0,75000.0,Diesel
+Mahindra Scorpio SLE,mahindra,2012,565000.0,62000.0,Diesel
+Toyota Innova 2.5,toyota,2006,365000.0,73000.0,Diesel
+Maruti Suzuki Alto,maruti,2011,145000.0,41000.0,Petrol
+Maruti Suzuki Wagon,maruti,2011,210000.0,35000.0,Petrol
+Tata Nano Cx,tata,2013,40000.0,2200.0,Petrol
+Maruti Suzuki Alto,maruti,2013,125000.0,39000.0,Petrol
+Maruti Suzuki Wagon,maruti,2009,135000.0,45000.0,Petrol
+Maruti Suzuki Swift,maruti,2006,135000.0,45000.0,Petrol
+Tata Sumo Victa,tata,2012,285000.0,65000.0,Diesel
+Maruti Suzuki Wagon,maruti,2010,145000.0,54870.0,Petrol
+Maruti Suzuki Alto,maruti,2010,135000.0,34580.0,Petrol
+Volkswagen Passat Diesel,volkswagen,2009,450000.0,97000.0,Diesel
+Renault Scala RxL,renault,2015,375000.0,25000.0,Diesel
+Hyundai Grand i10,hyundai,2014,365000.0,20000.0,Petrol
+Hyundai i20 Active,hyundai,2015,500000.0,18000.0,Petrol
+Mahindra Xylo E4,mahindra,2012,400000.0,35000.0,Diesel
+Mahindra Jeep MM,mahindra,2019,390000.0,60.0,Diesel
+Mahindra Bolero SLE,mahindra,2013,330000.0,80200.0,Diesel
+Force Motors Force,force,2015,580000.0,3200.0,Diesel
+Maruti Suzuki SX4,maruti,2012,265000.0,46000.0,Diesel
+Mahindra Jeep CL550,mahindra,2019,379000.0,0.0,Diesel
+Maruti Suzuki Alto,maruti,2015,219000.0,5000.0,Petrol
+Mahindra Jeep CL550,mahindra,2018,385000.0,588.0,Diesel
+Toyota Etios,toyota,2011,275000.0,36000.0,Diesel
+Volkswagen Polo,volkswagen,2015,330000.0,38000.0,Diesel
+Honda City ZX,honda,2008,110000.0,45000.0,Petrol
+Maruti Suzuki Wagon,maruti,2006,80000.0,71200.0,Petrol
+Honda City VX,honda,2016,519000.0,52000.0,Diesel
+Mahindra Thar CRDe,mahindra,2016,730000.0,29000.0,Diesel
+Audi A4 1.8,audi,2009,699000.0,47000.0,Petrol
+Mercedes Benz GLA,mercedes,2015,2000000.0,20000.0,Diesel
+Land Rover Freelander,land,2015,2100000.0,30000.0,Diesel
+Renault Kwid RXT,renault,2017,340000.0,5000.0,Petrol
+Tata Aria Pleasure,tata,2014,390000.0,35000.0,Diesel
+Mercedes Benz B,mercedes,2014,1400000.0,31000.0,Petrol
+Datsun GO T,datsun,2016,245000.0,7000.0,Petrol
+Tata Indigo eCS,tata,2016,320000.0,175400.0,Diesel
+Honda Jazz VX,honda,2016,450000.0,41000.0,Petrol
+Honda Amaze 1.2,honda,2014,311000.0,33000.0,Petrol
+Honda City,honda,2012,399999.0,45000.0,Petrol
+Honda City,honda,2015,599999.0,39000.0,Diesel
+Mahindra Scorpio S4,mahindra,2015,855000.0,30000.0,Diesel
+Hyundai i20 Active,hyundai,2015,535000.0,37000.0,Diesel
+Maruti Suzuki Ciaz,maruti,2017,699000.0,14000.0,Petrol
+Chevrolet Tavera Neo,chevrolet,2013,375000.0,55000.0,Diesel
+Hyundai Eon Sportz,hyundai,2012,178000.0,30000.0,Petrol
+Tata Sumo Gold,tata,2013,300000.0,50000.0,Diesel
+Maruti Suzuki Wagon,maruti,2003,90000.0,45000.0,Petrol
+Maruti Suzuki Esteem,maruti,2006,95000.0,45000.0,Petrol
+Maruti Suzuki Eeco,maruti,2015,255000.0,9300.0,Petrol
+Chevrolet Enjoy 1.4,chevrolet,2013,245000.0,55000.0,Diesel
+Maruti Suzuki Wagon,maruti,2015,289999.0,22000.0,Petrol
+Nissan Terrano XL,nissan,2015,499999.0,60000.0,Diesel
+Renault Duster 85,renault,2014,489999.0,59000.0,Diesel
+Renault Duster 85,renault,2015,549999.0,19000.0,Diesel
+Maruti Suzuki Dzire,maruti,2013,380000.0,30000.0,Petrol
+Renault Kwid RXT,renault,2018,325000.0,15000.0,Petrol
+Maruti Suzuki Maruti,maruti,2003,57000.0,56758.0,Petrol
+Renault Kwid 1.0,renault,2018,349999.0,10000.0,Petrol
+Renault Scala RxL,renault,2014,349999.0,49000.0,Diesel
+Hyundai Grand i10,hyundai,2014,410000.0,41000.0,Petrol
+Maruti Suzuki Swift,maruti,2011,225000.0,45000.0,Petrol
+Chevrolet Beat LS,chevrolet,2010,120000.0,43000.0,Petrol
+Hyundai Santro Xing,hyundai,2000,59000.0,56450.0,Petrol
+Chevrolet Beat LS,chevrolet,2010,80000.0,56000.0,Petrol
+Chevrolet Beat LS,chevrolet,2015,220000.0,32700.0,Petrol
+Ford EcoSport Titanium,ford,2016,599000.0,30000.0,Diesel
+Hyundai Accent GLX,hyundai,2006,80000.0,56000.0,Petrol
+Mahindra TUV300 T4,mahindra,2016,675000.0,9000.0,Diesel
+Tata Indica V2,tata,2008,150000.0,11000.0,Petrol
+Tata Indigo CS,tata,2009,72500.0,46000.0,Diesel
+Maruti Suzuki Swift,maruti,2019,610000.0,73.0,Petrol
+Mahindra Scorpio VLX,mahindra,2004,230000.0,160000.0,Diesel
+Honda Accord,honda,2009,175000.0,58559.0,Petrol
+Ford EcoSport Titanium,ford,2014,520000.0,57000.0,Diesel
+Maruti Suzuki Ertiga,maruti,2015,524999.0,50000.0,Diesel
+Honda Amaze,honda,2014,299999.0,37000.0,Petrol
+Maruti Suzuki Dzire,maruti,2012,299999.0,40000.0,Petrol
+Honda City,honda,2011,284999.0,55000.0,Petrol
+Mahindra Scorpio 2.6,mahindra,2007,220000.0,170000.0,Diesel
+Maruti Suzuki Dzire,maruti,2014,424999.0,55000.0,Diesel
+Honda City,honda,2015,644999.0,39000.0,Petrol
+Honda Mobilio,honda,2014,399999.0,44000.0,Petrol
+Toyota Corolla Altis,toyota,2009,199999.0,65000.0,Petrol
+Honda City,honda,2014,584999.0,39000.0,Petrol
+Skoda Laura,skoda,2012,349999.0,44000.0,Diesel
+Renault Duster,renault,2015,449999.0,49000.0,Diesel
+Maruti Suzuki Ertiga,maruti,2018,799999.0,9000.0,Diesel
+Maruti Suzuki Dzire,maruti,2015,444999.0,45000.0,Diesel
+Mahindra XUV500,mahindra,2014,649999.0,47000.0,Diesel
+Hyundai Verna Fluidic,hyundai,2012,444999.0,40000.0,Diesel
+Maruti Suzuki Vitara,maruti,2016,689999.0,29000.0,Diesel
+Maruti Suzuki Wagon,maruti,2016,344999.0,15000.0,Petrol
+Mahindra Scorpio,mahindra,2015,944999.0,45000.0,Diesel
+Honda Amaze,honda,2014,274999.0,35000.0,Petrol
+Mahindra XUV500,mahindra,2013,689999.0,80000.0,Diesel
+Mahindra Scorpio,mahindra,2013,574999.0,68000.0,Diesel
+Skoda Laura,skoda,2013,374999.0,50000.0,Diesel
+Volkswagen Polo,volkswagen,2010,199999.0,60000.0,Diesel
+Hyundai Elite i20,hyundai,2016,549999.0,9000.0,Petrol
+Tata Manza Aura,tata,2012,130000.0,72000.0,Diesel
+Chevrolet Sail UVA,chevrolet,2013,210000.0,60000.0,Petrol
+Hyundai Verna Fluidic,hyundai,2013,401000.0,45000.0,Diesel
+Audi A4 2.0,audi,2012,1350000.0,40000.0,Diesel
+Hyundai Elantra SX,hyundai,2013,600000.0,20000.0,Petrol
+Mahindra Scorpio VLX,mahindra,2013,610000.0,35000.0,Diesel
+Mahindra KUV100 K8,mahindra,2016,400000.0,20000.0,Diesel
+Hyundai Grand i10,hyundai,2017,524999.0,6821.0,Petrol
+Hyundai i20,hyundai,2014,449999.0,23000.0,Petrol
+Hyundai Eon,hyundai,2014,174999.0,14000.0,Petrol
+Hyundai i10,hyundai,2012,244999.0,38000.0,Petrol
+Hyundai i20 Active,hyundai,2015,574999.0,35000.0,Diesel
+Datsun Redi GO,datsun,2017,244999.0,22000.0,Petrol
+Toyota Etios Liva,toyota,2011,239999.0,41000.0,Petrol
+Hyundai Accent,hyundai,2010,99999.0,45000.0,Petrol
+Hyundai Verna,hyundai,2014,489999.0,44000.0,Diesel
+Maruti Suzuki Swift,maruti,2013,324999.0,45000.0,Diesel
+Toyota Fortuner,toyota,2011,1074999.0,52000.0,Diesel
+Hyundai i10 Sportz,hyundai,2012,230000.0,34000.0,Petrol
+Mahindra Bolero Power,mahindra,2018,699000.0,1800.0,Diesel
+Mahindra XUV500,mahindra,2015,1000000.0,15000.0,Diesel
+Honda City 1.5,honda,2010,240000.0,400000.0,Petrol
+Chevrolet Spark LT,chevrolet,2009,110000.0,44000.0,Petrol
+Mahindra XUV500,mahindra,2016,1130000.0,72000.0,Diesel
+Tata Indigo eCS,tata,2014,250000.0,40000.0,Diesel
+Skoda Rapid Elegance,skoda,2013,340000.0,48000.0,Diesel
+Tata Vista Quadrajet,tata,2011,120000.0,90000.0,Diesel
+Maruti Suzuki Alto,maruti,2015,265000.0,12000.0,Petrol
+Maruti Suzuki Zen,maruti,2003,85000.0,69900.0,Petrol
+Hyundai i10 Magna,hyundai,2011,175000.0,45000.0,Petrol
+Maruti Suzuki Swift,maruti,2016,350000.0,166000.0,Diesel
+Honda City ZX,honda,2008,149000.0,42000.0,Petrol
+Mahindra Jeep MM,mahindra,2006,425000.0,122.0,Diesel
+Chevrolet Beat Diesel,chevrolet,2017,150000.0,62000.0,Diesel
+Honda City 1.5,honda,2010,225000.0,70000.0,Petrol
+Hyundai Verna 1.4,hyundai,2014,375000.0,36000.0,Petrol
+Toyota Innova 2.5,toyota,2012,770000.0,0.0,Diesel
+Maruti Suzuki Maruti,maruti,1995,30000.0,55000.0,Petrol
+Maruti Suzuki Swift,maruti,2014,335000.0,55000.0,Diesel
+Hyundai Elite i20,hyundai,2015,450000.0,20000.0,Diesel
+Maruti Suzuki Swift,maruti,2012,225000.0,40000.0,Petrol
+Maruti Suzuki Versa,maruti,2004,80000.0,50000.0,Petrol
+Tata Indigo LX,tata,2016,130000.0,104000.0,Diesel
+Volkswagen Vento Konekt,volkswagen,2011,245000.0,65000.0,Diesel
+Mercedes Benz C,mercedes,2002,399000.0,41000.0,Petrol
+Maruti Suzuki Ertiga,maruti,2013,450000.0,90000.0,Diesel
+Honda City,honda,2000,65000.0,80000.0,Petrol
+Hyundai Santro Xing,hyundai,2006,75000.0,46000.0,Petrol
+Maruti Suzuki Omni,maruti,2001,70000.0,70000.0,Petrol
+Hyundai Sonata Transform,hyundai,2017,190000.0,36469.0,Diesel
+Hyundai Elite i20,hyundai,2018,600000.0,7800.0,Petrol
+Maruti Suzuki Alto,maruti,2017,240000.0,60000.0,Petrol
+Maruti Suzuki Alto,maruti,2011,155000.0,32000.0,Petrol
+Honda Jazz S,honda,2009,169999.0,24695.0,Petrol
+Hyundai Grand i10,hyundai,2017,450000.0,15141.0,Petrol
+Maruti Suzuki Zen,maruti,2001,40000.0,40000.0,Petrol
+Mahindra Scorpio W,mahindra,2012,165000.0,65000.0,Diesel
+Maruti Suzuki Alto,maruti,2014,270000.0,22000.0,Petrol
+Hyundai Grand i10,hyundai,2016,280000.0,59910.0,Diesel
+Mahindra XUV500 W8,mahindra,2012,560000.0,100000.0,Diesel
+Hyundai Creta 1.6,hyundai,2016,950000.0,25000.0,Petrol
+Hyundai i20 Magna,hyundai,2013,310000.0,35000.0,Petrol
+Renault Duster 85,renault,2015,715000.0,65000.0,Diesel
+Hyundai Grand i10,hyundai,2014,340000.0,35000.0,Petrol
+Honda Brio V,honda,2012,235000.0,33000.0,Petrol
+Mahindra TUV300 T4,mahindra,2017,610000.0,68000.0,Diesel
+Chevrolet Spark LS,chevrolet,2010,95000.0,23000.0,Petrol
+Mahindra TUV300 T8,mahindra,2018,1000000.0,4500.0,Diesel
+Maruti Suzuki Swift,maruti,2015,220000.0,129000.0,Diesel
+Nissan X Trail,nissan,2019,1200000.0,300.0,Diesel
+Maruti Suzuki Alto,maruti,2015,230000.0,5000.0,Petrol
+Ford Ikon 1.3,ford,2001,45000.0,65000.0,Petrol
+Toyota Fortuner 3.0,toyota,2010,940000.0,131000.0,Diesel
+Tata Manza ELAN,tata,2010,155555.0,111111.0,Petrol
+Mercedes Benz A,mercedes,2013,1500000.0,14000.0,Petrol
+Chevrolet Beat LS,chevrolet,2016,210000.0,22000.0,Diesel
+Ford EcoSport Trend,ford,2013,495000.0,38000.0,Diesel
+Tata Indigo LS,tata,2016,125000.0,70000.0,Diesel
+Hyundai i20 Magna,hyundai,2010,195000.0,36000.0,Petrol
+Volkswagen Vento Highline,volkswagen,2015,550000.0,34000.0,Diesel
+Renault Kwid RXT,renault,2015,270000.0,43000.0,Petrol
+Ford EcoSport Titanium,ford,2014,500000.0,40000.0,Diesel
+Honda Amaze 1.5,honda,2016,240000.0,160000.0,Diesel
+Hyundai Verna 1.6,hyundai,2017,800000.0,12000.0,Petrol
+BMW 5 Series,bmw,2011,1299000.0,49000.0,Diesel
+Skoda Superb 1.8,skoda,2011,530000.0,68000.0,Petrol
+Audi Q3 2.0,audi,2013,1499000.0,37000.0,Diesel
+Mahindra Bolero DI,mahindra,2012,220000.0,59466.0,Diesel
+Ford Figo Duratorq,ford,2012,250000.0,99000.0,Diesel
+Maruti Suzuki Wagon,maruti,2018,395000.0,25500.0,Petrol
+Mahindra Logan Diesel,mahindra,2009,130000.0,66000.0,Petrol
+Tata Nano GenX,tata,2010,32000.0,44005.0,Petrol
+Mahindra TUV300 T4,mahindra,2016,540000.0,35000.0,Diesel
+Hyundai Elite i20,hyundai,2015,405000.0,28000.0,Petrol
+Hyundai Elite i20,hyundai,2015,400000.0,30000.0,Petrol
+Honda City SV,honda,2017,760000.0,4000.0,Petrol
+Maruti Suzuki Baleno,maruti,2016,500000.0,28000.0,Petrol
+Ford Figo Petrol,ford,2011,175000.0,75000.0,Petrol
+Honda City,honda,2017,750000.0,3000.0,Petrol
+Hyundai Elite i20,hyundai,2015,419000.0,20000.0,Petrol
+Maruti Suzuki Versa,maruti,2004,90000.0,50000.0,Petrol
+Hyundai Eon Era,hyundai,2018,140000.0,2110.0,Petrol
+Mitsubishi Pajero Sport,mitsubishi,2015,1540000.0,43222.0,Petrol
+Hyundai i10 Magna,hyundai,2008,275000.0,100200.0,Petrol
+Toyota Corolla H2,toyota,2003,150000.0,100000.0,Petrol
+Maruti Suzuki Swift,maruti,2011,230000.0,65.0,Petrol
+Tata Indigo CS,tata,2015,123000.0,100000.0,Diesel
+Hyundai Xcent Base,hyundai,2016,300000.0,140000.0,Diesel
+Hyundai Accent Executive,hyundai,2009,165000.0,48000.0,Petrol
+Maruti Suzuki Baleno,maruti,2016,498000.0,22000.0,Petrol
+Tata Zest XE,tata,2018,480000.0,103553.0,Diesel
+Maruti Suzuki Dzire,maruti,2017,488000.0,80000.0,Diesel
+Tata Sumo Gold,tata,2014,250000.0,99000.0,Diesel
+Toyota Corolla Altis,toyota,2010,220000.0,58000.0,Petrol
+Maruti Suzuki Eeco,maruti,2013,290000.0,70000.0,LPG
+Toyota Fortuner 3.0,toyota,2015,1525000.0,120000.0,Diesel
+Mahindra XUV500 W6,mahindra,2013,548900.0,49800.0,Diesel
+Tata Tigor Revotron,tata,2019,650000.0,100.0,Diesel
+Maruti Suzuki 800,maruti,2001,55000.0,81876.0,Petrol
+Maruti Suzuki Ertiga,maruti,2015,550000.0,75000.0,Petrol
+Honda Mobilio S,honda,2014,399000.0,44000.0,Diesel
+Maruti Suzuki Ertiga,maruti,2016,730000.0,55000.0,Diesel
+Maruti Suzuki Vitara,maruti,2017,725000.0,36000.0,Diesel
+Hyundai Verna 1.6,hyundai,2016,195000.0,56000.0,Diesel
+Maruti Suzuki Swift,maruti,2007,130000.0,62000.0,Petrol
+Maruti Suzuki Omni,maruti,2014,190000.0,6020.0,Petrol
+Honda Amaze,honda,2013,250000.0,55700.0,Diesel
+Tata Indica,tata,2005,80000.0,42000.0,Petrol
+Hyundai Santro Xing,hyundai,2003,120000.0,50000.0,Petrol
+Maruti Suzuki Zen,maruti,2010,149000.0,35000.0,Petrol
+Maruti Suzuki Wagon,maruti,2014,250000.0,18500.0,Petrol
+Maruti Suzuki Wagon,maruti,2007,120000.0,7000.0,Petrol
+Honda Brio VX,honda,2017,450000.0,11000.0,Petrol
+Maruti Suzuki Zen,maruti,2003,99999.0,53000.0,Petrol
+Maruti Suzuki Zen,maruti,2008,135000.0,23000.0,Petrol
+Maruti Suzuki Wagon,maruti,2016,225000.0,35500.0,Diesel
+Maruti Suzuki Alto,maruti,2010,99000.0,22134.0,Petrol
+Renault Kwid RXT,renault,2019,370000.0,1000.0,Petrol
+Tata Nano Lx,tata,2010,52000.0,9000.0,Petrol
+Jaguar XE XE,jaguar,2016,2800000.0,8500.0,Petrol
+Hyundai Eon Magna,hyundai,2014,190000.0,35000.0,Petrol
+Honda City 1.5,honda,2014,499000.0,22000.0,Petrol
+Maruti Suzuki Ritz,maruti,2010,149000.0,40000.0,Petrol
+Hyundai Grand i10,hyundai,2017,400000.0,20000.0,Petrol
+Hyundai Eon D,hyundai,2016,120000.0,87000.0,Petrol
+Maruti Suzuki Swift,maruti,2015,250000.0,55000.0,Petrol
+Maruti Suzuki Wagon,maruti,2017,375000.0,23000.0,Petrol
+Honda Amaze 1.2,honda,2014,381000.0,6000.0,Petrol
+Maruti Suzuki Estilo,maruti,2013,180000.0,65000.0,Petrol
+Maruti Suzuki Vitara,maruti,2016,580000.0,25000.0,Diesel
+Maruti Suzuki Eeco,maruti,2015,278000.0,39000.0,Petrol
+Hyundai Creta 1.6,hyundai,2016,1000000.0,8000.0,Petrol
+Mahindra Scorpio Vlx,mahindra,2013,690000.0,75000.0,Diesel
+Maruti Suzuki Ertiga,maruti,2012,480000.0,51000.0,Diesel
+Mitsubishi Lancer 1.8,mitsubishi,2006,85000.0,50000.0,Petrol
+Maruti Suzuki Maruti,maruti,2001,40000.0,75000.0,Petrol
+Maruti Suzuki Alto,maruti,2015,90000.0,55800.0,Petrol
+Hyundai Grand i10,hyundai,2015,340000.0,53000.0,Petrol
+Hyundai Eon D,hyundai,2018,260000.0,25000.0,Petrol
+Ford Fiesta SXi,ford,2009,250000.0,56400.0,Petrol
+Maruti Suzuki Ritz,maruti,2010,180000.0,72160.0,Diesel
+Hyundai Verna Fluidic,hyundai,2012,350000.0,10000.0,Diesel
+Maruti Suzuki Wagon,maruti,2006,90001.0,48000.0,Petrol
+Maruti Suzuki Estilo,maruti,2007,115000.0,36000.0,Petrol
+Audi A6 2.0,audi,2012,1599000.0,11500.0,Diesel
+Maruti Suzuki Wagon,maruti,2003,130000.0,133000.0,Petrol
+Maruti Suzuki Wagon,maruti,2009,159000.0,27000.0,Petrol
+Maruti Suzuki Wagon,maruti,2009,160000.0,35000.0,Petrol
+Maruti Suzuki Alto,maruti,2010,110000.0,55000.0,Petrol
+Maruti Suzuki Baleno,maruti,2016,425000.0,40000.0,Petrol
+Hyundai Verna 1.6,hyundai,2019,900000.0,2000.0,Petrol
+Maruti Suzuki Swift,maruti,2009,150000.0,45000.0,Petrol
+Hyundai Getz Prime,hyundai,2009,110000.0,20000.0,Petrol
+Hyundai Santro,hyundai,2000,51999.0,88000.0,Petrol
+Hyundai Getz Prime,hyundai,2009,115000.0,20000.0,Petrol
+Chevrolet Beat PS,chevrolet,2012,215000.0,65422.0,Diesel
+Ford EcoSport Trend,ford,2017,580000.0,10000.0,Petrol
+Maruti Suzuki Dzire,maruti,2013,380000.0,35000.0,Petrol
+Hyundai Fluidic Verna,hyundai,2013,350000.0,117000.0,Diesel
+Tata Indica V2,tata,2005,35000.0,150000.0,Diesel
+BMW X1 xDrive20d,bmw,2011,1150000.0,72000.0,Diesel
+Hyundai i20 Asta,hyundai,2010,300000.0,10750.0,Petrol
+Honda City 1.5,honda,2009,269000.0,55000.0,Petrol
+Tata Nano,tata,2013,60000.0,6800.0,Petrol
+Chevrolet Cruze LTZ,chevrolet,2014,400000.0,41000.0,Diesel
+Hyundai Verna Fluidic,hyundai,2015,430000.0,73000.0,Diesel
+Maruti Suzuki Swift,maruti,2011,140000.0,65000.0,Diesel
+Mahindra XUV500 W6,mahindra,2014,8500003.0,45000.0,Diesel
+Mahindra XUV500 W10,mahindra,2018,1299000.0,40000.0,Diesel
+Maruti Suzuki Alto,maruti,2014,199000.0,37000.0,Petrol
+Hyundai Accent GLE,hyundai,2006,90000.0,55000.0,Petrol
+Force Motors One,force,2013,550000.0,140000.0,Diesel
+Maruti Suzuki Alto,maruti,2019,265000.0,9800.0,Petrol
+Chevrolet Spark 1.0,chevrolet,2011,100000.0,27000.0,Petrol
+Hyundai i10,hyundai,2009,215000.0,27000.0,Petrol
+Toyota Etios Liva,toyota,2012,380000.0,20000.0,Diesel
+Renault Duster 85PS,renault,2013,401919.0,57923.0,Diesel
+Chevrolet Enjoy,chevrolet,2014,490000.0,30201.0,Diesel
+Maruti Suzuki Alto,maruti,2017,280000.0,6200.0,Petrol
+BMW 5 Series,bmw,2009,650000.0,37518.0,Petrol
+Toyota Etios Liva,toyota,2014,160000.0,24652.0,Petrol
+Mahindra Jeep MM,mahindra,2004,424000.0,383.0,Diesel
+Chevrolet Beat LS,chevrolet,2016,225000.0,95000.0,Diesel
+Chevrolet Cruze LTZ,chevrolet,2011,350000.0,35000.0,Diesel
+Jeep Wrangler Unlimited,jeep,2015,950000.0,3528.0,Diesel
+Maruti Suzuki Ertiga,maruti,2013,485000.0,52500.0,Diesel
+Hyundai Verna VGT,hyundai,2010,205000.0,47900.0,Diesel
+Maruti Suzuki Omni,maruti,2012,160000.0,14000.0,Petrol
+Maruti Suzuki Celerio,maruti,2018,310000.0,37000.0,Petrol
+Tata Zest Quadrajet,tata,2017,180000.0,90000.0,Diesel
+Mahindra XUV500 W6,mahindra,2013,549900.0,52800.0,Diesel
+Tata Indigo CS,tata,2016,150000.0,104000.0,Diesel
+Hyundai i10 Era,hyundai,2011,175000.0,30000.0,Petrol
+Tata Indigo eCS,tata,2014,95000.0,195000.0,Diesel
+Tata Indigo LX,tata,2016,230000.0,104000.0,Diesel
+Tata Indigo eCS,tata,2016,230000.0,104000.0,Diesel
+Tata Indigo Marina,tata,2004,180000.0,70000.0,Diesel
+Hyundai Xcent SX,hyundai,2015,400000.0,43000.0,Diesel
+Hyundai Eon Magna,hyundai,2013,185000.0,23000.0,Petrol
+Renault Duster 85,renault,2015,385000.0,51000.0,Diesel
+Maruti Suzuki Alto,maruti,2009,90000.0,62000.0,Petrol
+Tata Nano LX,tata,2010,32000.0,48008.0,Petrol
+Renault Duster 110,renault,2013,435000.0,39000.0,Diesel
+Maruti Suzuki Wagon,maruti,2010,225000.0,40000.0,Petrol
+Maruti Suzuki Swift,maruti,2006,189700.0,48247.0,Petrol
+Maruti Suzuki Ertiga,maruti,2012,389700.0,39000.0,Diesel
+Maruti Suzuki Swift,maruti,2014,365000.0,23000.0,Petrol
+Maruti Suzuki Alto,maruti,2017,360000.0,9400.0,Petrol
+Hyundai i20 Magna,hyundai,2010,210000.0,50000.0,Petrol
+Hyundai i10 Magna,hyundai,2009,170000.0,75000.0,Petrol
+Tata Zest XE,tata,2017,380000.0,70000.0,Diesel
+Mahindra Xylo E8,mahindra,2009,295000.0,64000.0,Diesel
+Toyota Corolla Altis,toyota,2010,185000.0,55000.0,Petrol
+Tata Manza Aqua,tata,2014,160000.0,200000.0,Diesel
+Renault Kwid 1.0,renault,2018,290000.0,2137.0,Petrol
+Tata Venture EX,tata,2013,100000.0,30000.0,Diesel
+Maruti Suzuki Swift,maruti,2014,315000.0,44000.0,Petrol
+Skoda Octavia Classic,skoda,2006,114990.0,65000.0,Diesel
+Maruti Suzuki Omni,maruti,2012,120000.0,160000.0,LPG
+Chevrolet Beat Diesel,chevrolet,2011,125000.0,56000.0,Diesel
+Tata Sumo Gold,tata,2012,210000.0,75000.0,Diesel
+Hyundai Verna 1.6,hyundai,2018,855000.0,42000.0,Diesel
+Mahindra Scorpio 2.6,mahindra,2007,260000.0,56000.0,Diesel
+Maruti Suzuki Zen,maruti,2002,95000.0,10544.0,Petrol
+Maruti Suzuki Swift,maruti,2011,255000.0,64000.0,Petrol
+Mahindra Scorpio SLX,mahindra,2008,300000.0,70000.0,Diesel
+Hyundai Grand i10,hyundai,2014,340000.0,25000.0,Petrol
+Hyundai Elite i20,hyundai,2017,550000.0,15000.0,Petrol
+Ford Ikon 1.6,ford,2003,60000.0,50000.0,Petrol
+Toyota Innova 2.5,toyota,2011,750000.0,147000.0,Diesel
+Nissan Sunny XL,nissan,2011,230000.0,52000.0,Petrol
+Chevrolet Beat LT,chevrolet,2012,130000.0,90001.0,Diesel
+Maruti Suzuki Alto,maruti,2017,270000.0,21000.0,Petrol
+Maruti Suzuki Swift,maruti,2012,280000.0,48006.0,Diesel
+Maruti Suzuki Swift,maruti,2012,280000.0,48006.0,Diesel
+Toyota Innova 2.0,toyota,2012,600000.0,80000.0,Diesel
+Maruti Suzuki Swift,maruti,2010,190000.0,74000.0,Diesel
+Hyundai Elite i20,hyundai,2015,500000.0,22000.0,Petrol
+Mahindra XUV500 W10,mahindra,2016,1065000.0,41000.0,Diesel
+Volkswagen Polo Trendline,volkswagen,2015,350000.0,25000.0,Diesel
+Toyota Etios Liva,toyota,2012,350000.0,85000.0,Diesel
+Mahindra TUV300 T4,mahindra,2016,540000.0,29500.0,Diesel
+Hyundai Elite i20,hyundai,2015,470000.0,30000.0,Petrol
+Hyundai Santro Xing,hyundai,2014,179000.0,57000.0,Petrol
+Maruti Suzuki Zen,maruti,2003,48000.0,60000.0,Petrol
+Maruti Suzuki Ciaz,maruti,2016,650000.0,50000.0,Petrol
+Hyundai Eon Era,hyundai,2013,190000.0,39700.0,Petrol
+Hyundai Elantra 1.8,hyundai,2012,500000.0,65000.0,Petrol
+Maruti Suzuki Swift,maruti,2010,270000.0,67000.0,Diesel
+Maruti Suzuki Zen,maruti,2008,125000.0,46000.0,Petrol
+Hyundai Eon Era,hyundai,2012,188000.0,38000.0,Petrol
+Hyundai Grand i10,hyundai,2016,380000.0,27000.0,Petrol
+Hyundai Verna Fluidic,hyundai,2011,365000.0,43000.0,Diesel
+Ford EcoSport Trend,ford,2014,465000.0,47000.0,Petrol
+Hyundai i20 Magna,hyundai,2011,240000.0,42000.0,Petrol
+Chevrolet Beat Diesel,chevrolet,2016,179999.0,19336.0,Diesel
+Tata Indica eV2,tata,2015,140000.0,60105.0,Diesel
+Jaguar XF 2.2,jaguar,2013,2190000.0,29000.0,Diesel
+Audi Q5 2.0,audi,2014,2390000.0,34000.0,Diesel
+BMW 3 Series,bmw,2011,1075000.0,35000.0,Diesel
+Maruti Suzuki Swift,maruti,2015,475000.0,22000.0,Petrol
+BMW X1 sDrive20d,bmw,2012,1025000.0,41000.0,Diesel
+Maruti Suzuki S,maruti,2016,615000.0,21000.0,Diesel
+Maruti Suzuki Ertiga,maruti,2013,475000.0,48000.0,Diesel
+Maruti Suzuki Alto,maruti,2016,270000.0,38000.0,Petrol
+Honda City SV,honda,2014,475000.0,34000.0,Diesel
+Volkswagen Vento Comfortline,volkswagen,2011,240000.0,45933.0,Petrol
+Honda City 1.5,honda,2005,120000.0,68000.0,Petrol
+Audi A4 2.0,audi,2016,1900000.0,44000.0,Diesel
+Mahindra KUV100,mahindra,2017,360000.0,35000.0,Diesel
+Tata Zest XE,tata,2018,450000.0,102563.0,Diesel
+Mahindra XUV500 W8,mahindra,2015,900000.0,28600.0,Diesel
+Maruti Suzuki Swift,maruti,2017,650000.0,41800.0,Diesel
+Tata Sumo Gold,tata,2014,275000.0,116000.0,Diesel
+Maruti Suzuki Swift,maruti,2009,210000.0,59000.0,Petrol
+Mahindra Scorpio 2.6,mahindra,2004,175000.0,58000.0,Diesel
+Maruti Suzuki Omni,maruti,2009,85000.0,45000.0,Petrol
+Mitsubishi Pajero Sport,mitsubishi,2015,1490000.0,42590.0,Diesel
+Renault Duster,renault,2014,800000.0,7400.0,Diesel
+Volkswagen Jetta Comfortline,volkswagen,2009,450000.0,54500.0,Diesel
+Maruti Suzuki Ertiga,maruti,2012,1000000.0,200000.0,Diesel
+Audi A4 2.0,audi,2013,1510000.0,27000.0,Diesel
+Volvo S80 Summum,volvo,2015,1850000.0,42000.0,Diesel
+Toyota Corolla Altis,toyota,2014,790000.0,29000.0,Petrol
+Mitsubishi Pajero Sport,mitsubishi,2015,1725000.0,37000.0,Diesel
+Chevrolet Beat LT,chevrolet,2012,135000.0,36000.0,Petrol
+BMW X1,bmw,2011,1000000.0,34000.0,Diesel
+Datsun Redi GO,datsun,2018,299999.0,7000.0,Petrol
+Mercedes Benz C,mercedes,2009,1225000.0,76000.0,Diesel
+Mahindra Scorpio SLX,mahindra,2004,175000.0,60000.0,Diesel
+Volkswagen Vento Comfortline,volkswagen,2011,200000.0,95000.0,Diesel
+Tata Indigo CS,tata,2017,270000.0,50000.0,Diesel
+Ford Figo Petrol,ford,2019,525000.0,0.0,Petrol
+Honda City ZX,honda,2006,180000.0,50000.0,Petrol
+Maruti Suzuki Wagon,maruti,2008,140000.0,68000.0,Petrol
+Ford EcoSport Trend,ford,2014,400000.0,16000.0,Petrol
+Maruti Suzuki Swift,maruti,2016,499000.0,51000.0,Diesel
+Maruti Suzuki Omni,maruti,2009,85000.0,56000.0,Petrol
+Maruti Suzuki Zen,maruti,2004,70000.0,100000.0,Petrol
+Renault Duster RxL,renault,2015,550000.0,36000.0,Petrol
+Maruti Suzuki Swift,maruti,2014,370000.0,11523.0,Petrol
+Maruti Suzuki Baleno,maruti,2018,690000.0,1000.0,Petrol
+Honda WR V,honda,2009,250000.0,60000.0,Petrol
+Tata Indigo CS,tata,2016,110000.0,85000.0,Diesel
+Renault Duster 110,renault,2013,490000.0,38600.0,Diesel
+Mahindra Scorpio LX,mahindra,2009,320000.0,95500.0,Diesel
+Maruti Suzuki Zen,maruti,2004,68000.0,56000.0,Petrol
+Maruti Suzuki Wagon,maruti,2014,130000.0,37458.0,Petrol
+Maruti Suzuki SX4,maruti,2016,970000.0,85960.0,Diesel
+Audi A3 Cabriolet,audi,2015,3100000.0,12516.0,Petrol
+Hyundai Eon D,hyundai,2018,280000.0,35000.0,Petrol
+Maruti Suzuki Zen,maruti,2009,125000.0,0.0,Petrol
+Mahindra Scorpio SLX,mahindra,2008,285000.0,80000.0,Diesel
+Hyundai Santro AE,hyundai,2011,165000.0,45000.0,Petrol
+Maruti Suzuki Swift,maruti,2009,250000.0,51000.0,Diesel
+Mahindra Xylo D2,mahindra,2011,390000.0,48000.0,Diesel
+Hyundai Santro,hyundai,2003,60000.0,51000.0,Petrol
+Chevrolet Beat LT,chevrolet,2015,215000.0,90000.0,Diesel
+Maruti Suzuki Swift,maruti,2015,475000.0,43000.0,Diesel
+Mahindra XUV500 W8,mahindra,2015,899000.0,53000.0,Diesel
+Toyota Fortuner 3.0,toyota,2013,1499000.0,97000.0,Diesel
+Maruti Suzuki Alto,maruti,2013,240000.0,20000.0,Petrol
+Hyundai Getz GLE,hyundai,2007,99000.0,55000.0,Petrol
+Maruti Suzuki Swift,maruti,2014,260000.0,120000.0,Diesel
+Hyundai Creta 1.6,hyundai,2019,1200000.0,0.0,Petrol
+Hyundai Santro Xing,hyundai,2007,115000.0,46000.0,Petrol
+Hyundai Santro Xing,hyundai,2009,88000.0,43200.0,Petrol
+Mahindra Xylo D2,mahindra,2011,390000.0,56000.0,Diesel
+Hyundai Santro Xing,hyundai,2007,135000.0,42000.0,Petrol
+Tata Indica V2,tata,2009,90000.0,30600.0,Diesel
+Hyundai i10 Sportz,hyundai,2011,220000.0,38000.0,Petrol
+Hyundai Grand i10,hyundai,2017,424999.0,2550.0,Petrol
+Hyundai Santro Xing,hyundai,2007,135000.0,47000.0,Petrol
+Honda City 1.5,honda,2005,95000.0,41000.0,Petrol
+Nissan Micra XL,nissan,2017,430000.0,62500.0,Diesel
+Honda City 1.5,honda,2005,115000.0,68000.0,Petrol
+Maruti Suzuki Alto,maruti,2015,215000.0,50000.0,Petrol
+Maruti Suzuki Wagon,maruti,2004,53000.0,69000.0,Petrol
+Maruti Suzuki Ertiga,maruti,2012,500000.0,48000.0,Diesel
+Tata Indica eV2,tata,2012,85000.0,55000.0,Diesel
+Maruti Suzuki Omni,maruti,2013,165000.0,25000.0,Petrol
+Hyundai Eon Era,hyundai,2014,200000.0,28400.0,Petrol
+Hyundai Eon,hyundai,2014,200000.0,28000.0,Petrol
+Maruti Suzuki Swift,maruti,2015,425000.0,42000.0,Diesel
+Hyundai Verna 1.6,hyundai,2012,600000.0,29000.0,Diesel
+Chevrolet Tavera LS,chevrolet,2005,130000.0,68485.0,Diesel
+Tata Tiago Revotron,tata,2018,430000.0,3500.0,Petrol
+Tata Tiago Revotorq,tata,2019,568500.0,0.0,Petrol
+Maruti Suzuki Zen,maruti,2006,71000.0,32000.0,Petrol
+Mahindra KUV100 K8,mahindra,2018,560000.0,8000.0,Diesel
+Ford EcoSport Titanium,ford,2014,590000.0,34000.0,Diesel
+Ford Fusion 1.4,ford,2007,125000.0,85455.0,Diesel
+Hyundai Santro Xing,hyundai,2007,135000.0,46000.0,Petrol
+Hyundai Santro,hyundai,2002,60000.0,47000.0,Petrol
+Fiat Linea Emotion,fiat,2009,120000.0,64000.0,Petrol
+Ford Ikon 1.3,ford,2008,95000.0,46000.0,Petrol
+Maruti Suzuki Omni,maruti,2017,240000.0,8000.0,Petrol
+Tata Indica V2,tata,2012,115000.0,64000.0,Diesel
+Mahindra Scorpio S4,mahindra,2015,795000.0,63000.0,Diesel
+Hyundai Santro Xing,hyundai,2007,55000.0,65000.0,Petrol
+Mahindra Xylo D2,mahindra,2009,300000.0,62000.0,Diesel
+Hyundai Grand i10,hyundai,2014,320000.0,41000.0,Petrol
+Maruti Suzuki Alto,maruti,2015,265000.0,14000.0,Petrol
+Toyota Corolla,toyota,2006,160000.0,40000.0,Petrol
+Hyundai Eon Magna,hyundai,2017,300000.0,1600.0,Petrol
+Tata Sumo Grande,tata,2010,130000.0,90000.0,Diesel
+Maruti Suzuki Swift,maruti,2011,250000.0,58000.0,Diesel
+Volkswagen Polo Highline1.2L,volkswagen,2013,380000.0,27000.0,Petrol
+Maruti Suzuki Alto,maruti,2003,42000.0,60000.0,Petrol
+Tata Tiago Revotron,tata,2017,400000.0,31000.0,Petrol
+Maruti Suzuki Swift,maruti,2009,120000.0,90000.0,Diesel
+Maruti Suzuki Swift,maruti,2009,120000.0,90000.0,Diesel
+Tata Indigo eCS,tata,2016,130000.0,150000.0,Diesel
+Chevrolet Beat LS,chevrolet,2014,189000.0,31000.0,Diesel
+Mahindra Xylo E8,mahindra,2011,365000.0,43000.0,Diesel
+Hyundai Eon D,hyundai,2013,170000.0,20000.0,Petrol
+Tata Sumo Gold,tata,2013,215000.0,100000.0,Petrol
+Tata Nano,tata,2013,60000.0,7000.0,Petrol
+Hyundai Elite i20,hyundai,2017,599999.0,31000.0,Petrol
+Hyundai i10 Magna,hyundai,2009,400000.0,33000.0,Petrol
+Hyundai Creta,hyundai,2016,900000.0,60000.0,Diesel
+Volkswagen Polo,volkswagen,2013,299999.0,48000.0,Diesel
+Maruti Suzuki Dzire,maruti,2014,374999.0,33000.0,Petrol
+Tata Bolt XM,tata,2015,600000.0,15000.0,Petrol
+Maruti Suzuki Alto,maruti,2005,70000.0,47000.0,Petrol
+Maruti Suzuki Alto,maruti,2005,100000.0,40000.0,Petrol
+Maruti Suzuki Ritz,maruti,2010,150000.0,38000.0,Diesel
+Maruti Suzuki Alto,maruti,2017,225000.0,12500.0,Petrol
+Maruti Suzuki Dzire,maruti,2009,210000.0,42000.0,Petrol
+Hyundai i20 Asta,hyundai,2014,425000.0,31000.0,Petrol
+Maruti Suzuki Swift,maruti,2008,162000.0,60000.0,Diesel
+Tata Indica V2,tata,2005,60000.0,80000.0,Diesel
+Mahindra Scorpio VLX,mahindra,2014,650000.0,77000.0,Diesel
+Toyota Innova 2.5,toyota,2012,750000.0,75000.0,Diesel
+Mahindra Xylo E8,mahindra,2010,375000.0,40000.0,Diesel
+Hyundai i20 Magna,hyundai,2011,230000.0,47000.0,Petrol
+Maruti Suzuki Omni,maruti,2000,35999.0,60000.0,Petrol
+Mahindra KUV100,mahindra,2016,380000.0,26500.0,Petrol
+Mahindra KUV100 K8,mahindra,2019,560000.0,2875.0,Petrol
+Datsun Go Plus,datsun,2016,285000.0,13900.0,Petrol
+Ford Endeavor 4x4,ford,2019,2900000.0,9000.0,Diesel
+Tata Indica V2,tata,2005,39999.0,80000.0,Diesel
+Hyundai Santro Xing,hyundai,2006,85000.0,60000.0,Petrol
+Maruti Suzuki Wagon,maruti,2016,395000.0,20000.0,Petrol
+Maruti Suzuki Swift,maruti,2008,175000.0,58000.0,Diesel
+Maruti Suzuki Alto,maruti,2019,400000.0,1500.0,Petrol
+Toyota Innova 2.5,toyota,2011,750000.0,75000.0,Diesel
+Maruti Suzuki Alto,maruti,2016,250000.0,2450.0,Petrol
+Maruti Suzuki Alto,maruti,2019,425000.0,1625.0,Petrol
+Volkswagen Polo Highline1.2L,volkswagen,2017,525000.0,45000.0,Petrol
+Mahindra Logan,mahindra,2009,130000.0,65000.0,Diesel
+Maruti Suzuki 800,maruti,2000,30000.0,33400.0,Petrol
+Mahindra Scorpio,mahindra,2011,475000.0,60123.0,Diesel
+Chevrolet Sail 1.2,chevrolet,2013,300000.0,28000.0,Petrol
+Hyundai Santro AE,hyundai,2003,60000.0,70000.0,Petrol
+Maruti Suzuki Wagon,maruti,2006,100000.0,7000.0,Petrol
+Hyundai Eon,hyundai,2018,260000.0,25000.0,Petrol
+Tata Manza,tata,2015,100000.0,100000.0,Diesel
+Toyota Etios G,toyota,2013,265000.0,42000.0,Petrol
+Toyota Qualis,toyota,2003,180000.0,100000.0,Diesel
+Hyundai Santro Xing,hyundai,2004,45000.0,137495.0,Petrol
+Tata Indica eV2,tata,2016,50500.0,91200.0,Diesel
+Honda City 1.5,honda,2009,270000.0,55000.0,Petrol
+Tata Zest XE,tata,2017,290000.0,120000.0,Diesel
+Mahindra Quanto C4,mahindra,2013,325000.0,63000.0,Diesel
+Tata Indigo eCS,tata,2016,160000.0,104000.0,Diesel
+Maruti Suzuki Swift,maruti,2016,350000.0,146000.0,Diesel
+Hyundai Elite i20,hyundai,2011,290000.0,40000.0,Petrol
+Hyundai i20 Select,hyundai,2011,290000.0,40000.0,Petrol
+Chevrolet Tavera Neo,chevrolet,2007,465000.0,100800.0,Diesel
+Maruti Suzuki Dzire,maruti,2016,325000.0,150000.0,Diesel
+Hyundai Elite i20,hyundai,2018,510000.0,2100.0,Petrol
+Honda City VX,honda,2016,860000.0,95000.0,Petrol
+Maruti Suzuki Dzire,maruti,2016,450000.0,2500.0,Diesel
+Hyundai Getz,hyundai,2006,125000.0,80000.0,Petrol
+Mercedes Benz C,mercedes,2006,500001.0,15000.0,Petrol
+Maruti Suzuki Alto,maruti,2005,95000.0,65000.0,Petrol
+Skoda Fabia,skoda,2009,110000.0,45000.0,Petrol
+Maruti Suzuki Ritz,maruti,2011,270000.0,50000.0,Petrol
+Tata Indica V2,tata,2009,110000.0,30000.0,Diesel
+Toyota Corolla Altis,toyota,2009,300000.0,132000.0,Petrol
+Tata Zest XM,tata,2018,260000.0,27000.0,Diesel
+Mahindra Quanto C8,mahindra,2013,390000.0,40000.0,Diesel
